@@ -14,7 +14,7 @@ pwsh -NoProfile -File app.ps1 sample.json
 
 Replace `sample.json` with a JSON file following the same structure. The app prints a JSON report to standard output.
 
-Each record has a name, fixed UTC offset in minutes, local start minute, and local end minute. Offset changes are entered explicitly.
+Each record has a name, fixed UTC offset in minutes, local start minute, and local end minute. Enter all minute values as whole JSON numbers. Offset changes are entered explicitly. The main overlap uses UTC-relative minutes. The local overlap lists the same window in each participant’s local minutes, in input order.
 
 ## Verify
 

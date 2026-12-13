@@ -10,6 +10,23 @@
       840,
       960
     ],
-    "minutes": 120
+    "minutes": 120,
+    "local_overlap": [
+      {
+        "name": "East",
+        "start": 540,
+        "end": 660
+      },
+      {
+        "name": "Central Europe",
+        "start": 900,
+        "end": 1020
+      },
+      {
+        "name": "UK",
+        "start": 840,
+        "end": 960
+      }
+    ]
   }
 }
